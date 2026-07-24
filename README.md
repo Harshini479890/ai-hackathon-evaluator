@@ -44,7 +44,7 @@ No database is used — every evaluation is stateless.
 ### 1. Clone the repository
 Open a terminal in VS Code (`` Ctrl + ` ``) and run:
 ```bash
-git clone https://github.com/SamhithaDatta/ai-hackathon-evaluator
+git clone https://github.com/Harshini479890/AI-Hackathon-Evaluator
 ```
 
 Then open the folder:
